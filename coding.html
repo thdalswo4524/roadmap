@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>코딩 커리큘럼</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --bg: #0E0E12; --surface: #17171D; --surface2: #1E1E26; --border: #252530;
+  --white: #F4F2EE; --mid: #8A8898; --accent: #3ECF8E; --accent-soft: rgba(62,207,142,0.1);
+}
+body { font-family: 'Noto Sans KR', sans-serif; background: var(--bg); color: var(--white); max-width: 480px; margin: 0 auto; padding-bottom: 60px; }
+.back-bar { display: flex; align-items: center; padding: 16px 20px; border-bottom: 1px solid var(--border); }
+.back-bar a { font-size: 13px; color: var(--mid); text-decoration: none; }
+.hero { padding: 36px 24px 28px; position: relative; overflow: hidden; border-bottom: 1px solid var(--border); }
+.hero::before { content: ''; position: absolute; top: -80px; right: -80px; width: 260px; height: 260px; background: radial-gradient(circle, rgba(62,207,142,0.1) 0%, transparent 70%); pointer-events: none; }
+.hero-tag { display: inline-block; font-size: 9px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; background: var(--accent-soft); color: var(--accent); padding: 4px 12px; border-radius: 4px; margin-bottom: 14px; }
+.hero h1 { font-family: 'DM Serif Display', serif; font-size: 36px; line-height: 1.1; margin-bottom: 10px; }
+.hero h1 span { color: var(--accent); }
+.hero p { font-size: 13.5px; color: var(--mid); line-height: 1.7; }
+.sec-label { font-size: 9px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--mid); padding: 28px 24px 12px; }
+.steps { padding: 0 24px; display: flex; flex-direction: column; position: relative; }
+.steps::before { content: ''; position: absolute; left: 44px; top: 0; bottom: 0; width: 1px; background: linear-gradient(to bottom, var(--accent), rgba(62,207,142,0.1)); }
+.step { display: flex; gap: 16px; margin-bottom: 20px; position: relative; }
+.step-num { width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; flex-shrink: 0; position: relative; z-index: 1; border: 2px solid var(--accent); background: var(--bg); color: var(--accent); }
+.step-body { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 18px 18px 16px; flex: 1; margin-top: 2px; }
+.step-badge { display: inline-block; font-size: 8px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; background: var(--accent-soft); color: var(--accent); padding: 2px 8px; border-radius: 3px; margin-bottom: 6px; }
+.step-body h3 { font-size: 16px; font-weight: 700; margin-bottom: 4px; color: var(--white); }
+.step-target { font-size: 11.5px; color: var(--mid); margin-bottom: 10px; line-height: 1.5; }
+.step-goals { list-style: none; display: flex; flex-direction: column; gap: 5px; margin-bottom: 12px; }
+.step-goals li { font-size: 12px; color: var(--mid); display: flex; gap: 7px; line-height: 1.5; }
+.step-goals li::before { content: '✓'; color: var(--accent); font-size: 11px; font-weight: 700; flex-shrink: 0; margin-top: 1px; }
+.step-pills { display: flex; flex-wrap: wrap; gap: 5px; }
+.step-pill { font-size: 10px; font-weight: 600; padding: 3px 9px; border-radius: 6px; background: var(--surface2); color: var(--mid); border: 1px solid var(--border); }
+.summary { margin: 8px 24px 0; background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 20px; }
+.summary-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.s-item .s-lbl { font-size: 9px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--mid); margin-bottom: 4px; }
+.s-item .s-val { font-size: 14px; font-weight: 600; color: var(--white); }
+@keyframes fadeUp { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+.hero { animation: fadeUp 0.4s ease both; }
+.steps { animation: fadeUp 0.4s 0.1s ease both; }
+.summary { animation: fadeUp 0.4s 0.2s ease both; }
+</style>
+</head>
+<body>
+<div class="back-bar"><a href="index.html">← 커리큘럼 홈</a></div>
+<div class="hero">
+  <span class="hero-tag">Coding</span>
+  <h1>코딩<br><span>커리큘럼</span></h1>
+  <p>입문부터 AI까지, 학생의 수준과<br>목표에 맞는 단계별 맞춤 수업</p>
+</div>
+<div class="sec-label">단계별 커리큘럼</div>
+<div class="steps">
+  <div class="step">
+    <div class="step-num">1</div>
+    <div class="step-body">
+      <span class="step-badge">Step 01</span>
+      <h3>스크래치 입문 🐱</h3>
+      <p class="step-target">코딩이 처음인 학생 · 초등 전학년</p>
+      <ul class="step-goals">
+        <li>캐릭터 움직이기, 말하기, 소리 넣기</li>
+        <li>조건문·반복문·변수 개념 체험</li>
+        <li>나만의 게임 & 애니메이션 완성</li>
+        <li>발표 & 포트폴리오 작품 제작</li>
+      </ul>
+      <div class="step-pills">
+        <span class="step-pill">8주 과정</span>
+        <span class="step-pill">주 1회 2시간</span>
+        <span class="step-pill">블록 코딩</span>
+      </div>
+    </div>
+  </div>
+  <div class="step">
+    <div class="step-num">2</div>
+    <div class="step-body">
+      <span class="step-badge">Step 02</span>
+      <h3>파이썬 / C언어 기초~중급 💻</h3>
+      <p class="step-target">배운 적 있지만 실력이 부족한 학생 · 중고등</p>
+      <ul class="step-goals">
+        <li>변수·조건문·반복문 핵심 개념 정리</li>
+        <li>함수·리스트·딕셔너리 실습</li>
+        <li>과제·시험 대비 코드 리뷰</li>
+        <li>오류 디버깅 & 스스로 해결하는 능력</li>
+      </ul>
+      <div class="step-pills">
+        <span class="step-pill">수준 맞춤</span>
+        <span class="step-pill">파이썬 / C언어</span>
+        <span class="step-pill">중고등 / 대학</span>
+      </div>
+    </div>
+  </div>
+  <div class="step">
+    <div class="step-num">3</div>
+    <div class="step-body">
+      <span class="step-badge">Step 03</span>
+      <h3>심화 실습 & 프로젝트 🚀</h3>
+      <p class="step-target">실전 프로젝트를 원하는 학생 · 고등 / 대학</p>
+      <ul class="step-goals">
+        <li>알고리즘 문제 풀이 (백준 / 프로그래머스)</li>
+        <li>미니 프로젝트 기획 & 완성</li>
+        <li>코드 품질 & 리팩토링 이해</li>
+        <li>포트폴리오용 결과물 제작</li>
+      </ul>
+      <div class="step-pills">
+        <span class="step-pill">프로젝트 중심</span>
+        <span class="step-pill">알고리즘</span>
+        <span class="step-pill">포트폴리오</span>
+      </div>
+    </div>
+  </div>
+  <div class="step">
+    <div class="step-num">4</div>
+    <div class="step-body">
+      <span class="step-badge">Step 04</span>
+      <h3>AI 기초 🤖</h3>
+      <p class="step-target">AI가 궁금한 학생 · 파이썬 기초 필요</p>
+      <ul class="step-goals">
+        <li>AI·머신러닝 개념 이해 (원리 중심)</li>
+        <li>파이썬으로 간단한 모델 실습</li>
+        <li>ChatGPT API 활용</li>
+        <li>AI 서비스 기획 & 미니 프로젝트</li>
+      </ul>
+      <div class="step-pills">
+        <span class="step-pill">선택 과정</span>
+        <span class="step-pill">파이썬 기초 필요</span>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="sec-label">수업 안내</div>
+<div class="summary">
+  <div class="summary-grid">
+    <div class="s-item"><div class="s-lbl">수업 형태</div><div class="s-val">1:1 화상</div></div>
+    <div class="s-item"><div class="s-lbl">진행 방식</div><div class="s-val">실습 중심</div></div>
+    <div class="s-item"><div class="s-lbl">수준 진단</div><div class="s-val">첫 수업 진단</div></div>
+    <div class="s-item"><div class="s-lbl">단계 조율</div><div class="s-val">유연하게</div></div>
+  </div>
+</div>
+</body>
+</html>
