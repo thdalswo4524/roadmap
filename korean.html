@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>수능 국어 커리큘럼</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;700;900&family=Noto+Sans+KR:wght@300;400;500;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --bg: #FDFAF7; --surface: #FFFFFF; --border: #EDE8E0;
+  --dark: #1C1714; --mid: #7A7068; --light: #C8C0B4;
+  --accent: #C0392B; --accent-soft: #FDF0EF;
+}
+body { font-family: 'Noto Sans KR', sans-serif; background: var(--bg); color: var(--dark); max-width: 480px; margin: 0 auto; padding-bottom: 60px; }
+.back-bar { display: flex; align-items: center; padding: 14px 20px; border-bottom: 1px solid var(--border); background: var(--surface); }
+.back-bar a { font-size: 13px; color: var(--mid); text-decoration: none; }
+.hero { background: var(--accent); padding: 40px 24px 32px; position: relative; overflow: hidden; }
+.hero::after { content: '국어'; position: absolute; right: -10px; bottom: -20px; font-family: 'Noto Serif KR', serif; font-size: 100px; font-weight: 900; color: rgba(255,255,255,0.06); pointer-events: none; line-height: 1; }
+.hero-tag { display: inline-block; font-size: 9px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; background: rgba(255,255,255,0.15); color: #fff; padding: 4px 12px; border-radius: 4px; margin-bottom: 14px; }
+.hero h1 { font-family: 'DM Serif Display', serif; font-size: 38px; color: #fff; line-height: 1.1; margin-bottom: 10px; }
+.hero p { font-size: 13.5px; color: rgba(255,255,255,0.75); line-height: 1.7; }
+.sec-label { font-size: 9px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--light); padding: 28px 24px 12px; }
+.grades { padding: 0 24px; display: flex; flex-direction: column; gap: 12px; }
+.grade { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; overflow: hidden; }
+.grade-header { padding: 18px 20px 14px; display: flex; align-items: flex-start; justify-content: space-between; border-bottom: 1px solid var(--border); }
+.grade-badge { display: inline-block; font-size: 8px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; padding: 2px 8px; border-radius: 3px; margin-bottom: 5px; background: var(--accent-soft); color: var(--accent); }
+.grade-title { font-family: 'Noto Serif KR', serif; font-size: 18px; font-weight: 700; color: var(--dark); }
+.grade-range { font-size: 20px; font-weight: 900; line-height: 1; opacity: 0.08; font-family: 'DM Serif Display', serif; color: var(--accent); }
+.grade-body { padding: 16px 20px; }
+.grade-row { margin-bottom: 12px; }
+.grade-row:last-child { margin-bottom: 0; }
+.row-label { font-size: 9px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--light); margin-bottom: 4px; }
+.row-text { font-size: 13px; color: var(--mid); line-height: 1.65; }
+.goal-box { background: var(--accent-soft); border-left: 3px solid var(--accent); padding: 10px 14px; border-radius: 0 8px 8px 0; font-size: 13px; color: var(--accent); line-height: 1.6; font-weight: 500; }
+.example-wrap { padding: 0 24px; }
+.example { background: var(--dark); border-radius: 16px; padding: 24px 22px; position: relative; overflow: hidden; }
+.example::before { content: '"'; position: absolute; top: -10px; right: 12px; font-family: 'DM Serif Display', serif; font-size: 100px; color: rgba(255,255,255,0.04); line-height: 1; }
+.ex-label { font-size: 9px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #F87171; margin-bottom: 12px; }
+.example p { font-size: 13.5px; color: #C0BAB2; line-height: 1.8; position: relative; z-index: 1; }
+.summary { margin: 0 24px; background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 20px; }
+.summary-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.s-item .s-lbl { font-size: 9px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--light); margin-bottom: 4px; }
+.s-item .s-val { font-size: 14px; font-weight: 700; color: var(--dark); }
+@keyframes fadeUp { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+.hero { animation: fadeUp 0.4s ease both; }
+.grades { animation: fadeUp 0.4s 0.1s ease both; }
+.example-wrap { animation: fadeUp 0.4s 0.15s ease both; }
+.summary { animation: fadeUp 0.4s 0.2s ease both; }
+</style>
+</head>
+<body>
+<div class="back-bar"><a href="index.html">← 커리큘럼 홈</a></div>
+<div class="hero">
+  <span class="hero-tag">Korean · 수능대비</span>
+  <h1>수능<br>국어</h1>
+  <p>평가원 출제 원리 기반의 일관된<br>풀이법으로 킬러 안정화 & 시간 단축</p>
+</div>
+<div class="sec-label">등급별 커리큘럼</div>
+<div class="grades">
+  <div class="grade">
+    <div class="grade-header">
+      <div><span class="grade-badge">Top · 상위권</span><div class="grade-title">모의고사 1–2등급</div></div>
+      <div class="grade-range">1</div>
+    </div>
+    <div class="grade-body">
+      <div class="grade-row"><div class="row-label">대상</div><div class="row-text">기본기는 잡혀있지만 킬러에서 흔들리거나 시간이 부족한 학생</div></div>
+      <div class="grade-row"><div class="row-label">목표</div><div class="goal-box">평가원 출제 원리 기반의 일관된 풀이법 완성으로 킬러 안정화 및 실전 시간 단축</div></div>
+    </div>
+  </div>
+  <div class="grade">
+    <div class="grade-header">
+      <div><span class="grade-badge">Mid · 중위권</span><div class="grade-title">모의고사 3–4등급</div></div>
+      <div class="grade-range">3</div>
+    </div>
+    <div class="grade-body">
+      <div class="grade-row"><div class="row-label">대상</div><div class="row-text">감으로 풀거나 근거 찾기가 불안정하고 문학·독서 어느 한 쪽에서 자꾸 틀리는 학생</div></div>
+      <div class="grade-row"><div class="row-label">목표</div><div class="goal-box">지문 읽는 법과 선지 분석법을 체계화해 정확도와 속도를 동시에 끌어올리기</div></div>
+    </div>
+  </div>
+  <div class="grade">
+    <div class="grade-header">
+      <div><span class="grade-badge">Basic · 하위권</span><div class="grade-title">모의고사 5등급 이하</div></div>
+      <div class="grade-range">5</div>
+    </div>
+    <div class="grade-body">
+      <div class="grade-row"><div class="row-label">대상</div><div class="row-text">국어 자체가 막막하거나 문학 개념이 부실하고 독서 지문에서 길을 잃는 학생</div></div>
+      <div class="grade-row"><div class="row-label">목표</div><div class="goal-box">문학 개념 정리 및 지문 접근법 기초부터 잡아 국어에 대한 막막함을 없애는 것이 최우선</div></div>
+    </div>
+  </div>
+</div>
+<div class="sec-label">중위권 수업 예시</div>
+<div class="example-wrap">
+  <div class="example">
+    <div class="ex-label">수업 방식 — 중위권</div>
+    <p>감이나 단순 근거찾기에서 벗어나, 평가원이 왜 이 선지를 정답으로 만들었는지를 분석합니다.<br><br>지문에서 무엇을 읽어야 하는지, 선지에서 무엇을 확인해야 하는지를 일관된 기준으로 훈련합니다. 문학 선지 판단법, 독서 핵심 문장 추출, 화작·언매 유형별 접근 등 실전에서 바로 쓸 수 있는 방법론을 체계화합니다.</p>
+  </div>
+</div>
+<div class="sec-label">수업 안내</div>
+<div class="summary">
+  <div class="summary-grid">
+    <div class="s-item"><div class="s-lbl">수업 형태</div><div class="s-val">1:1 맞춤</div></div>
+    <div class="s-item"><div class="s-lbl">대상 학년</div><div class="s-val">고1–고3 / N수</div></div>
+    <div class="s-item"><div class="s-lbl">수준 진단</div><div class="s-val">첫 수업 진단</div></div>
+    <div class="s-item"><div class="s-lbl">교재 선택</div><div class="s-val">협의 후 결정</div></div>
+  </div>
+</div>
+</body>
+</html>
